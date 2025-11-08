@@ -203,15 +203,6 @@ Each service requires specific configuration. See individual README files for de
 - **Frontend**: Google OAuth Client ID, API URL
 - **Backend Services**: JWT secrets, database connections, email SMTP (for Auth)
 
-### Security Best Practices
-
-⚠️ **IMPORTANT**: Never commit secrets to version control!
-
-- Use .NET User Secrets for local development
-- Use environment variables or secret managers for production
-- Rotate JWT keys regularly
-- Use different credentials for each environment
-
 ## 📚 API Documentation
 
 Once all services are running, you can test the APIs:
